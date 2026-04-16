@@ -5,13 +5,19 @@
 - Tech baseline: SpriteKit iOS prototype exists
 - Existing systems: island, biomes, virtual controls, mice combat
 
-## Phase 1 — Vertical Slice (target: 10-14 days)
+## Phase 1 — Vertical Slice (target depends on option)
 - Playable 10-minute slice:
-  - polished player controller
-  - one biome fully arted
+  - polished player controller (virtual stick + dash + claw)
+  - one biome fully arted (commercial asset quality)
   - 3 enemy variants + mini-boss
   - one castle interaction + reward progression
   - SFX + juice pass
+
+### Timeline options (question #7 clarified)
+- **7 дней** — агрессивно: только core gameplay + минимальный polish
+- **14 дней** — рекомендовано: стабильный vertical slice уровня "показать ребёнку и друзьям"
+- **21 день** — максимально качественный slice: больше VFX, баланс и визуальная шлифовка
+
 
 ## Phase 2 — Content Expansion
 - Full 3-biome pass
