@@ -1,0 +1,18 @@
+KittyVamp — виртуальная команда разработки (роли и артефакты)
+================================================================
+
+A) World / Level — файлы: WorldConfig.swift, IslandVisuals.swift
+   Ответственность: остров, вода, 3 биома (сектора), мост на остров дракона, тропинки.
+
+B) Combat / Gameplay — файл: GameScene.swift (+ MouseEnemy.swift)
+   Ответственность: рывок, когти, конус попадания, HP, ИИ мышей.
+
+C) UX / Input — файл: VirtualControls.swift
+   Ответственность: мультитач, стик, кнопки атаки/рывка, одноразовые события.
+
+D) Art / Presentation — файл: EntityNodes.swift
+   Ответственность: растровые формы SKShapeNode (кот-вампир, мыши, замки, дракон).
+
+QC (smoke): запуск симулятора → движение стиком → атака убивает мышь → рывок даёт неуязвимость → выход на остров дракона по мосту.
+
+Сборка: xcodebuild -scheme kittyvamp -destination 'platform=iOS Simulator,name=iPhone 17' build
